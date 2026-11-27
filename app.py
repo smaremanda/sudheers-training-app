@@ -368,8 +368,9 @@ STEP_DOWNS = [
      "notes": "Start on a 4-6 in step, raise 2 in/week if pain-free (aim ~8-10 in by mid-Dec). Knee tracks over 2nd toe. Skip in race weeks."},
 ]
 
-PERONEAL = [
-    {"name": "Peroneal band eversion", "scheme": "3×15 each ankle", "notes": "Ankle-roll insurance (ankle roll = knee twist)."},
+MOBO = [
+    {"name": "MOBO board balance", "scheme": "2-3×60 sec/leg",
+     "notes": "Barefoot, knee soft but not deeply bent. Progress: eyes closed, then head turns. Ankle-roll insurance (ankle roll = knee twist). Stop for any inner-knee twinge."},
 ]
 
 LOWER_ISO = [
@@ -394,13 +395,13 @@ WEEKLY_PROGRAM = {
     "MON": {"title": "Mon — Easy run", "duration": "~5 min warm-up + run",
             "exercises": PRE_RUN_ACTIVATION + RUN_RULES},
     "TUE": {"title": "Tue — Upper Body A + knee isometrics", "duration": "~55 min total",
-            "exercises": ANCHOR_EXERCISES + LOWER_ISO + STEP_DOWNS + BIKE_NOTE + UPPER_BODY_A},
+            "exercises": ANCHOR_EXERCISES + LOWER_ISO + STEP_DOWNS + MOBO + BIKE_NOTE + UPPER_BODY_A},
     "WED": {"title": "Wed — Easy run", "duration": "~5 min warm-up + run",
             "exercises": PRE_RUN_ACTIVATION + RUN_RULES},
     "THU": {"title": "Thu — Upper Body B + slow strength", "duration": "~55 min total",
-            "exercises": ANCHOR_EXERCISES + LOWER_SLOW + BIKE_NOTE + UPPER_BODY_B},
+            "exercises": ANCHOR_EXERCISES + LOWER_SLOW + MOBO + BIKE_NOTE + UPPER_BODY_B},
     "FRI": {"title": "Fri — Swim / yoga + knee rehab", "duration": "~30 min + swim",
-            "exercises": KNEE_REHAB_BLOCK + PERONEAL + YOGA_NOTE},
+            "exercises": KNEE_REHAB_BLOCK + MOBO + YOGA_NOTE},
     "SAT": {"title": "Sat — Long run", "duration": "~5 min warm-up + run",
             "exercises": PRE_RUN_ACTIVATION + LONG_RULES},
     "SUN": {"title": "Sun — Short easy run or hike", "duration": "~5 min warm-up if running",
