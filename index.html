@@ -292,8 +292,8 @@ function dayKey(r){
   if(/race/.test(t)) return 'RACE';
   if(/rest|recovery|family/.test(t)) return null;
   if(/long run/.test(t)) return 'LONG';
-  if(/upper body a/.test(t)) return 'TUE';
-  if(/upper body b/.test(t)) return 'THU';
+  if(/upper body a|strength a/.test(t)) return 'TUE';
+  if(/upper body b|strength b/.test(t)) return 'THU';
   if(/swim|yoga|rehab/.test(t)) return 'FRI';
   if(/easy run|shakeout/.test(t)) return 'EASY';
   return ['SUN','MON','TUE','WED','THU','FRI','SAT'][parseISO(r.date).getDay()];

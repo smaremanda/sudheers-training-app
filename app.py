@@ -391,15 +391,41 @@ LOWER_SLOW = [
     {"name": "Single-leg glute bridge", "scheme": "3×10/side · 2-1-2", "notes": "Right-side emphasis."},
 ]
 
+# Strength A/B (since 2026-11-30): Apple Fitness+ ~20 min for upper body/core,
+# then a ~20 min focused lower block. Replaces the long UB A/B + LOWER_ISO /
+# LOWER_SLOW lists (kept above for reference).
+FITNESS_PLUS = [
+    {"name": "Apple Fitness+ strength", "scheme": "~20 min",
+     "notes": "Upper body / core. Skip lower-body moves that load a deep knee bend (deep squats, lunges, jump squats)."},
+]
+
+LOWER_A_QUADS = [
+    {"name": "Spanish squat hold", "scheme": "5×45 sec · 2 min rest",
+     "notes": "Knee bend ~75° now, ~90° from 12/14 if pain-free. ~70% effort. Discomfort up to 3/10 OK if gone within 24h; stop for catching or sharp pain."},
+    {"name": "Slow step-downs", "scheme": "3×8/leg · 3 sec down",
+     "notes": "Raise the step 2 in/week if pain-free (aim ~8-10 in by mid-Dec). Knee tracks over 2nd toe. Skip in race weeks."},
+    {"name": "Straight-knee calf raise hold", "scheme": "3×30 sec", "notes": "Top position. Gastroc + Achilles."},
+    {"name": "Tibialis anterior raises", "scheme": "2×20", "notes": "Shin insurance."},
+]
+
+LOWER_B_HAMS = [
+    {"name": "DB Romanian deadlift", "scheme": "3×8-10 · 3 sec down",
+     "notes": "Hip hinge, soft knees, flat back. Add weight over time. After 2 weeks switch to single-leg RDL 3×8/leg."},
+    {"name": "Heel-elevated bridge hold", "scheme": "3×30-45 sec",
+     "notes": "Heels on bench/chair, hips high. Hamstring isometric. Progress to single-leg."},
+    {"name": "Single-leg glute bridge", "scheme": "3×10/side · 2-1-2", "notes": "Extra set on the right."},
+    {"name": "Bent-knee calf raise", "scheme": "3×15 · 3-1-3", "notes": "Soleus, a key running muscle."},
+]
+
 WEEKLY_PROGRAM = {
     "MON": {"title": "Mon — Easy run", "duration": "~5 min warm-up + run",
             "exercises": PRE_RUN_ACTIVATION + RUN_RULES},
-    "TUE": {"title": "Tue — Upper Body A + knee isometrics", "duration": "~55 min total",
-            "exercises": ANCHOR_EXERCISES + LOWER_ISO + STEP_DOWNS + MOBO + BIKE_NOTE + UPPER_BODY_A},
+    "TUE": {"title": "Tue — Strength A: Fitness+ + quads/knee", "duration": "~40 min",
+            "exercises": FITNESS_PLUS + LOWER_A_QUADS + MOBO + BIKE_NOTE},
     "WED": {"title": "Wed — Easy run", "duration": "~5 min warm-up + run",
             "exercises": PRE_RUN_ACTIVATION + RUN_RULES},
-    "THU": {"title": "Thu — Upper Body B + slow strength", "duration": "~55 min total",
-            "exercises": ANCHOR_EXERCISES + LOWER_SLOW + MOBO + BIKE_NOTE + UPPER_BODY_B},
+    "THU": {"title": "Thu — Strength B: Fitness+ + hamstrings/glutes", "duration": "~40 min",
+            "exercises": FITNESS_PLUS + LOWER_B_HAMS + MOBO + BIKE_NOTE},
     "FRI": {"title": "Fri — Swim / yoga + knee rehab", "duration": "~30 min + swim",
             "exercises": KNEE_REHAB_BLOCK + MOBO + YOGA_NOTE},
     "SAT": {"title": "Sat — Long run", "duration": "~5 min warm-up + run",
